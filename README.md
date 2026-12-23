@@ -28,11 +28,11 @@ src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=androi
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown      2 hrs 33 mins         ███████▓░░░░░░░░░░░░░░░░░   31.19 %
-Java          1 hr 40 mins          █████░░░░░░░░░░░░░░░░░░░░   20.46 %
-Vue           1 hr 22 mins          ████▒░░░░░░░░░░░░░░░░░░░░   16.85 %
-JavaScript    58 mins               ███░░░░░░░░░░░░░░░░░░░░░░   11.84 %
-JSON          31 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.48 %
+Markdown      1 hr 18 mins          ███████░░░░░░░░░░░░░░░░░░   28.12 %
+Vue           57 mins               █████░░░░░░░░░░░░░░░░░░░░   20.65 %
+Java          43 mins               ████░░░░░░░░░░░░░░░░░░░░░   15.50 %
+JavaScript    24 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   08.99 %
+SQL           21 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   07.75 %
 ```
 
 <!--END_SECTION:waka-->
